@@ -32,7 +32,7 @@ allprojects {
 
 ```
 dependencies {
-    implementation 'com.github.smokelaboratory:whereabouts:1.0.0'
+    implementation 'com.github.smokelaboratory:whereabouts:1.0.3'
 }
 ```
 
